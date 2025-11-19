@@ -28,16 +28,14 @@ Node.js 16+, MySQL 8+, npm 7+
 
 ### Étapes
 
-```bash
-# 1. Naviguer dans le projet
-cd "c:\Users\PC_Julien\Desktop\bonne pratic de dev"
+```bash"
 
-# 2. Installer les dépendances
+# 1. Installer les dépendances
 npm install
 
-# 3. Créer la base de données (voir script SQL ci-dessous)
+# 2. Créer la base de données (voir script SQL ci-dessous)
 
-# 4. Configurer la connexion dans config/db.config.js
+# 3. Configurer la connexion dans config/db.config.js
 ```
 
 ### Script SQL
@@ -133,5 +131,5 @@ HTML/CSS/JS   API REST (JSON)              Tables: users, services, reservations
 ## 📞 Contact
 
 **Auteur** : Julien (Rayith)  
-**Date** : Janvier 2025  
+**Date** : Novembre 2025  
 **Contexte** : TP Bonnes Pratiques de Développement
